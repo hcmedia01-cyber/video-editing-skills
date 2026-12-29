@@ -2,7 +2,7 @@
 
 Skill dựng video dọc 9:16 cho Claude/Codex, xếp theo hai nhóm chính. Mỗi mẫu là một skill riêng, cài và gọi riêng được.
 
-**[Tải toàn bộ (ZIP)](https://github.com/hcmedia01-cyber/video-editing-skills/releases/download/v1.6.0/video-editing-skills-v1.6.0.zip)** · [Tất cả bản tải](https://github.com/hcmedia01-cyber/video-editing-skills/releases)
+**[Tải toàn bộ (ZIP)](https://github.com/hcmedia01-cyber/video-editing-skills/archive/refs/heads/main.zip)** · [Tất cả bản tải](https://github.com/hcmedia01-cyber/video-editing-skills/releases)
 
 ```text
 skills/
