@@ -37,7 +37,7 @@ Nếu `doctor.sh` báo lỗi, chạy `bash $SK/scripts/setup.sh` trước rồi 
   - `display`: phụ đề một dòng, khoảng 30 ký tự, `<từ khoá>` sẽ tô vàng
 - Quy tắc viết `tts`:
   - Mọi con số viết bằng chữ ("ba triệu bốn trăm chín mươi nghìn đồng", "hai mươi bảy tháng mười một").
-  - Số điện thoại đọc theo cụm, có dấu phẩy ("không chín không, ba chín hai, bốn tám sáu không").
+  - Số điện thoại đọc theo cụm, có dấu phẩy ("không chín không, một hai ba, bốn năm sáu bảy").
   - Không viết chữ IN HOA vì máy sẽ đánh vần.
   - Tên thương hiệu viết "Vietnam Express Tour".
 
