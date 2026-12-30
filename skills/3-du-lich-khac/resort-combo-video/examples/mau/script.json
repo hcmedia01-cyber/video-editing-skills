@@ -1,0 +1,24 @@
+{
+ "voice": "Đoan Trang",
+ "sentences": [
+  {"id": "s01", "tts": "Du lịch nghỉ dưỡng biển, ở Biển Xanh Resort mà chỉ x triệu một đêm, phòng view biển hẳn hoi.", "pause": 0.3},
+  {"id": "s02", "tts": "Có thật nha!", "pause": 0.5},
+  {"id": "s03", "tts": "Biển Xanh Resort nằm ngay sát biển, giữa rừng dừa xanh mát.", "pause": 0.3},
+  {"id": "s04", "tts": "Hồ bơi rộng nhìn thẳng ra biển, bãi cát dài, khu vui chơi nước cho các bé.", "pause": 0.3},
+  {"id": "s05", "tts": "Tới đây là chỉ muốn thả mình nghỉ ngơi thôi.", "pause": 0.5},
+  {"id": "s06", "tts": "Đi trong tuần, giá chỉ từ x triệu đồng một đêm cho phòng view biển.", "pause": 0.3},
+  {"id": "s07", "tts": "Còn nếu đi gia đình hay nhóm bạn đông người, bạn có thể chọn villa hai phòng ngủ chỉ từ y triệu, hoặc villa ba phòng ngủ từ z triệu đồng.", "pause": 0.3},
+  {"id": "s08", "tts": "Không gian rộng rãi, riêng tư, cả nhà ở chung mà vẫn thoải mái.", "pause": 0.5},
+  {"id": "s09", "tts": "Đặc biệt, bé dưới mười hai tuổi được miễn phí một bé.", "pause": 0.3},
+  {"id": "s10", "tts": "Thứ Bảy và những ngày cao điểm chỉ phụ thu nhẹ thôi.", "pause": 0.3},
+  {"id": "s11", "tts": "Giá khuyến mãi áp dụng đến hết ngày [ngày] tháng [tháng].", "pause": 0.5},
+  {"id": "s12", "tts": "Chuyện đi lại cũng không cần lo, vì có xe đưa đón miễn phí.", "pause": 0.3},
+  {"id": "s13", "tts": "Xe đón ở trung tâm lúc [giờ].", "pause": 0.3},
+  {"id": "s14", "tts": "Lúc về, xe chạy từ resort lúc [giờ].", "pause": 0.3},
+  {"id": "s15", "tts": "Số lượng ghế trên xe có hạn, tùy tình trạng chỗ trống tại thời điểm đặt dịch vụ, nên bạn nhớ đặt sớm để giữ chỗ.", "pause": 0.5},
+  {"id": "s16", "tts": "Bạn chỉ cần nhắn cho Tên Công Ty ngày đi dự kiến, số người lớn, số trẻ em kèm tuổi, và loại phòng bạn thích.", "pause": 0.3},
+  {"id": "s17", "tts": "Bên mình báo giá tốt nhất cho bạn liền.", "pause": 0.4},
+  {"id": "s18", "tts": "Gọi ngay theo số: không chín, x x x, x x x, x x x.", "pause": 0.5},
+  {"id": "s19", "tts": "Biển Xanh Resort, Tên Công Ty đang chờ bạn!", "pause": 0.3}
+ ]
+}

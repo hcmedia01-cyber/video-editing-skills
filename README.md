@@ -9,6 +9,7 @@ skills/
   1-video-noi-truoc-ong-kinh/   noi-1-studio-trang-do · noi-2-nhip-nhanh · noi-3-do-hoa-dong · noi-4-phu-de-karaoke · noi-5-hanta
   2-video-du-lich/              du-lich-1-vang-navy · du-lich-2-nhip-tiktok · du-lich-3-kinh-mo
   3-du-lich-khac/               tour-itinerary-video · tour-ad-vertical · itinerary-overlay-video
+                                hop-tac-khach-san · resort-combo-video · buu-thiep-giang-sinh
 ```
 
 ## 1. Video nói trước ống kính
@@ -47,6 +48,9 @@ Gửi lịch trình hoặc poster tour. Skill viết lời đọc, lồng giọn
 | `tour-itinerary-video` | Video ngang 16:9 giới thiệu tour theo lịch trình (mẫu Cửu Trại Câu V6, Remotion) |
 | `tour-ad-vertical` | Quảng cáo tour dọc theo công thức AIDA, giọng VieNeu, thẻ giá, lịch khởi hành (mẫu Nam Ninh 3N2Đ, Remotion) |
 | `itinerary-overlay-video` | Đã có video sạch chữ kèm giọng đọc, chỉ cần chèn đồ hoạ lịch trình (mẫu Vietnam 10 ngày, HyperFrames) |
+| `hop-tac-khach-san` | Nhân sự nói trước ống kính tại khách sạn: chữ khối vàng có sóng xanh, phụ đề Việt–Anh, cặp logo hai bên có vệt sáng lướt (HyperFrames) |
+| `resort-combo-video` | Quảng cáo combo resort 80–95 giây có giọng đọc, nhãn chương, giá và nút đặt phòng (HyperFrames) |
+| `buu-thiep-giang-sinh` | Video chúc Giáng sinh cho cả đội khoảng 22 giây: khung con tem, cành thông, tuyết, dấu bưu điện (HyperFrames) |
 
 ## Cài đặt
 
@@ -80,6 +84,8 @@ Dùng $du-lich-2-nhip-tiktok dựng video tour dọc theo lịch trình này.
 ```
 
 Cập nhật: `git pull --ff-only` rồi `python3 scripts/install.py --target claude --replace`.
+
+**Bản 1.7.0:** Thêm 3 mẫu trong nhóm 3: `hop-tac-khach-san`, `resort-combo-video`, `buu-thiep-giang-sinh`. Ví dụ dùng tên hư cấu; giá, số điện thoại và logo đối tác để trống cho bạn điền.
 
 **Bản 1.6.0:** Mẫu 1 Chữ Vàng (`noi-1-chu-vang`) đã gỡ, thay bằng `noi-1-studio-trang-do`.
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Combo Resort (quảng cáo nghỉ dưỡng)"
+  short_description: "Video dọc 80–95 giây bán combo resort: hook Playfair, nhãn chương đỏ đô, phụ đề từ khoá vàng, giọng Đoan Trang"
+  default_prompt: "Dùng $resort-combo-video dựng video quảng cáo combo resort này theo giá và ưu đãi tôi gửi."

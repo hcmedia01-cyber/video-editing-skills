@@ -33,6 +33,8 @@ Sau đóng gói: **tour-itinerary-video** tham số hóa lịch trình, cảnh, 
 - Cài thử vào thư mục trống, thay bản cũ có backup, đối chiếu hash từng file: đạt.
 - Không mở Studio/tab/file khi kiểm thử. Render một luồng, hữu hạn, dọn nhóm tiến trình do job tạo.
 
+- Bản 1.7.0: ba skill mới (hop-tac-khach-san, resort-combo-video, buu-thiep-giang-sinh) dựng thử bằng clip màu và tiếng tổng hợp qua đúng new_job.sh, build.py, render.sh; HyperFrames lint không lỗi, đã xem khung hình từng cảnh. Chưa chạy lại bước tạo giọng VieNeu trong lần kiểm này.
+
 ## Phạm vi hoàn chỉnh
 
 Gói hoàn chỉnh về workflow, template, font phân phối được, setup, kiểm tra, render, ví dụ và cập nhật Git. Không phải bản phát hành kèm video cá nhân, footage tải mạng, nhạc hoặc dataset giọng. Muốn dựng lại hai video mẫu, cung cấp các file trong examples/required-inputs.json; stage_example.py sẽ kiểm và gom đúng nguồn vào job mới. Mỗi job vẫn cần rà soát sự thật, quyền tư liệu và âm thanh thực tế.

@@ -1,0 +1,32 @@
+{
+ "moc": [0, 2.24, 4.52, 7.94, 12.49, 15.91, 21.7],
+ "o_nhip": 1.1392,
+ "canh": [
+  {"src": "clip1.mp4", "tu": 0.0},
+  {"src": "clip2.mp4", "tu": 0.1, "toc_do": 0.5, "phong": 1.25, "sang": 1.1},
+  {"src": "clip3.mp4", "tu": 0.1, "toc_do": 0.5},
+  {"src": "clip4.mp4", "tu": 5.0},
+  {"src": "clip5.mp4", "tu": 1.0, "toc_do": 0.5}
+ ],
+ "tem_cuoi": [
+  {"src": "clip1.mp4", "tu": 3.4, "toc_do": 0.5, "y": 0.4},
+  {"src": "clip4.mp4", "tu": 1.0, "toc_do": 0.5},
+  {"src": "clip5.mp4", "tu": 7.0, "toc_do": 0.5}
+ ],
+ "chu": {
+  "1": "Merry Christmas",
+  "2a": "A little joy",
+  "2b": "from our office",
+  "3": "From our family to yours",
+  "4": "Thank you, <span class=\"gold\">travellers</span>",
+  "5": "wherever you are",
+  "6": "Merry Christmas",
+  "phu": "and a Happy New Year 2027"
+ },
+ "dau": {"vong": "VIET NAM EXPRESS TOUR ★ SEASON'S GREETINGS ★", "ngay": "25.12", "nam": "2026"},
+ "logo": "logo-vne.png",
+ "web": "website-cua-ban.vn",
+ "lien_he": "WhatsApp +84 xx xxx xxxx",
+ "nhac": {"file": "music/bgm.mp3", "tu": 0},
+ "tieng_canh_1": true
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bưu Thiếp Giáng Sinh"
+  short_description: "Video chúc Giáng sinh 9:16 cho cả đội: ảnh trong con tem, cành thông, tuyết, dấu bưu điện, cắt theo nhịp nhạc"
+  default_prompt: "Dùng $buu-thiep-giang-sinh dựng video chúc Giáng sinh từ các clip quay cả đội của tôi."

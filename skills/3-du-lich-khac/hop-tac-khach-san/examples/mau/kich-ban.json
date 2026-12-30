@@ -1,0 +1,24 @@
+{
+ "ket": 4.8,
+ "logo_tu": 3.3,
+ "logo": {"ta": "vne-trang.png", "doi_tac": "doi-tac.svg", "bieu_tuong": "v-mark.png"},
+ "canh": [
+  {"src": "mat-tien.mp4", "in": 0, "d": 3.3, "g": "xem", "zoom": [1.09, 1.0]},
+  {"src": "nguoi-noi.mp4", "d": 3.0, "g": "mat", "zoom": [1.0, 1.03]},
+  {"src": "sanh.mp4", "in": 0.5, "d": 2.6, "g": "sang"},
+  {"src": "nguoi-noi.mp4", "d": 2.6, "g": "mat", "crop": "crop=in_w/1.25:in_h/1.25:in_w*.1:in_h*.17"},
+  {"src": "phong.mp4", "in": 0.5, "d": 2.5, "g": "toi", "speed": 1.2}
+ ],
+ "giong": [{"in": 0.4, "out": 11.0, "t": 3.5}],
+ "nhac": {"file": "music/bgm.mp3", "in": 0, "db": -6},
+ "phude": [
+  {"t": 3.5, "out": 6.2, "vi": "Xin chào cả nhà!", "en": "Hello everyone!"},
+  {"t": 6.3, "out": 8.8, "vi": "Chúng mình đang có mặt tại khách sạn", "en": "We are here at the hotel"},
+  {"t": 8.9, "out": 11.4, "vi": "Hai bên vừa trở thành đối tác", "en": "We have just become partners"},
+  {"t": 11.5, "out": 13.5, "vi": "Đặt phòng cùng chúng mình nha!", "en": "Come and book with us!"}
+ ],
+ "nhan": [{"t": 6.4, "d": 2.4, "vi": "Sảnh khách sạn", "en": "Hotel Lobby"}],
+ "chuong": [{"t": 8.95, "d": 2.4, "to": "ĐỐI TÁC", "nho": "CHIẾN LƯỢC", "x": 80, "y": 262, "s": 138}],
+ "mo": {"t": 0.25, "d": 3.0, "w": 880, "h": 618, "top": {"x": -8, "y": 174, "s": 184, "c": "HẠ LONG"}, "chu": [{"x": 0, "y": 356, "s": 135, "w": 900, "c": "KHÁCH SẠN"}, {"x": 0, "y": 578, "s": 181, "w": 600, "c": "TÊN MẪU"}]},
+ "the": {"vi": "Cùng bạn khám phá Hạ Long", "en": "Discover Hạ Long with us", "web": "website-cua-ban.vn"}
+}

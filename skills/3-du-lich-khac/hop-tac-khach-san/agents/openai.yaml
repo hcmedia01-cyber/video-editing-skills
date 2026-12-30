@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hợp Tác Khách Sạn (kiểu di sản, song ngữ)"
+  short_description: "Video dọc 9:16 người nói + cảnh khách sạn: chữ khối vàng có sóng xanh, phụ đề Việt–Anh, cặp logo lướt sáng"
+  default_prompt: "Dùng $hop-tac-khach-san dựng video giới thiệu hợp tác với khách sạn từ clip nhân sự nói và cảnh quay của tôi."
